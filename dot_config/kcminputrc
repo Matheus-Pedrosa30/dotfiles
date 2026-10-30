@@ -1,0 +1,11 @@
+[Keyboard]
+NumLock=0
+
+[Libinput][12625][20525][       X68HE Mouse]
+PointerAcceleration=0.000
+
+[Libinput][9370][23599][XCTECH Wireless-Receiver]
+PointerAcceleration=-0.400
+
+[Mouse]
+cursorTheme=McMojave-cursors
