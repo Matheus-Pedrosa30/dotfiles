@@ -1,0 +1,3 @@
+{{- $desktop := promptChoiceOnce . "desktop" "Desktop desta máquina" (list "kde" "hyprland" "none") "kde" -}}
+[data]
+    desktop = {{ $desktop | quote }}

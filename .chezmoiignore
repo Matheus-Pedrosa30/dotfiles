@@ -1,0 +1,15 @@
+README.md
+
+{{- if ne .desktop "kde" }}
+# rice KDE (MacTahoe): só em máquina com Plasma
+.config/kdeglobals
+.config/kwinrc
+.config/plasmashellrc
+.config/kcminputrc
+.config/kglobalshortcutsrc
+.config/plasma-org.kde.plasma.desktop-appletsrc
+.config/Kvantum
+.config/Kvantum/**
+.local/share/plasma
+.local/share/plasma/**
+{{- end }}

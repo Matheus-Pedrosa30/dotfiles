@@ -1,0 +1,8 @@
+#!/usr/bin/env fish
+# Instala/atualiza os plugins do fisher a partir do fish_plugins.
+# fish_plugins sha256: {{ include "dot_config/fish/fish_plugins" | sha256sum }}
+
+if not functions -q fisher
+    curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source
+end
+fisher update

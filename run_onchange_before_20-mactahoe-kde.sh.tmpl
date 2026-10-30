@@ -1,3 +1,4 @@
+{{- if eq .desktop "kde" -}}
 #!/usr/bin/env bash
 # Tema MacTahoe-kde (cores, Plasma style, Kvantum, Aurorae, look-and-feel).
 # Mudar o commit abaixo reinstala o tema no próximo `chezmoi apply`.
@@ -15,3 +16,4 @@ git -C "$dir" fetch --quiet --depth 1 origin "$rev"
 git -C "$dir" checkout --quiet --force FETCH_HEAD
 
 "$dir/install.sh"
+{{- end }}
