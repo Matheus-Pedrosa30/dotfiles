@@ -1,4 +1,4 @@
-# dotfiles-chezmoi
+# dotfiles
 
 Dotfiles gerenciados com [chezmoi](https://www.chezmoi.io/). CachyOS / Arch.
 
@@ -6,7 +6,7 @@ Dotfiles gerenciados com [chezmoi](https://www.chezmoi.io/). CachyOS / Arch.
 
 ```sh
 sudo pacman -S --needed chezmoi git paru fish kitty
-chezmoi init --apply https://github.com/Matheus-Pedrosa30/dotfiles-chezmoi.git
+chezmoi init --apply https://github.com/Matheus-Pedrosa30/dotfiles.git
 ```
 
 O `init` pergunta o desktop da máquina (`kde`, `hyprland` ou `none`) e guarda em
@@ -19,7 +19,7 @@ nele (ver `.chezmoiignore`). Para trocar depois: edite esse arquivo e rode
 | Parte | Arquivos |
 |---|---|
 | fish | `config.fish` (starship, greeting, PATH), `fish_plugins` |
-| kitty | `kitty.conf` (transparência 0.85 + blur) |
+| kitty | `kitty.conf` (transparência 0.75 + blur) |
 | KDE (MacTahoe) | `kdeglobals`, `kwinrc`, painéis/widgets, atalhos, Kvantum, plasmoids macoswidgets |
 | Geral | GTK settings, cursores McMojave, wallpaper, `environment.d` |
 

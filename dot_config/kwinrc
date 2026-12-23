@@ -1,6 +1,7 @@
 [Desktops]
 Id_1=9d0da2af-f6ca-4bc4-96b5-245769ad5494
-Number=1
+Id_2=dcfba9cc-bdba-4b61-9e63-484e1e530c5d
+Number=2
 Rows=1
 
 [Effect-better-blur-dx]
@@ -32,9 +33,27 @@ blurEnabled=true
 frozenappEnabled=false
 glassEnabled=false
 liquidglassEnabled=false
+minimizeallEnabled=true
+shakecursorEnabled=false
 shapecornersEnabled=false
 
+[Tiling][9d0da2af-f6ca-4bc4-96b5-245769ad5494][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
 [Tiling][9d0da2af-f6ca-4bc4-96b5-245769ad5494][3d41b54e-63a2-469c-bcc9-9f578623a870]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][9d0da2af-f6ca-4bc4-96b5-245769ad5494][e622f366-45c5-468a-9706-97e4ed0c06ff]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][dcfba9cc-bdba-4b61-9e63-484e1e530c5d][]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Tiling][dcfba9cc-bdba-4b61-9e63-484e1e530c5d][3d41b54e-63a2-469c-bcc9-9f578623a870]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
@@ -47,3 +66,4 @@ Scale=1
 [org.kde.kdecoration2]
 ButtonsOnLeft=M
 ButtonsOnRight=IAX
+library=org.kde.kwin.aurorae.v2

@@ -10,6 +10,10 @@ Switch to Last-Used Keyboard Layout=Meta+Alt+L,Meta+Alt+L,Alternar para o layout
 Switch to Next Keyboard Layout=Meta+Alt+K,Meta+Alt+K,Alternar para o próximo layout de teclado
 _k_friendly_name=Seletor de layouts de teclado
 
+[com.anthropic.Claude]
+8D7799F0F57195887ADF127384D40A09-Ctrl+Alt+Space=none,Ctrl+Alt+Space,Claude shortcut: Ctrl+Alt+Space
+_k_friendly_name=Claude
+
 [kmix]
 _k_friendly_name=Volume do áudio
 decrease_microphone_volume=Microphone Volume Down,Microphone Volume Down,Diminuir volume do microfone
@@ -46,6 +50,7 @@ ExposeClassCurrentDesktop=none,none,Alternar Apresentar Janelas (Classe de janel
 Grid View=Meta+G,Meta+G,Alternar para Visualização em Grade
 Increase Opacity=none,none,Aumentar a opacidade da janela ativa em 5%
 Kill Window=Meta+Ctrl+Esc,Meta+Ctrl+Esc,Matar janela
+MinimizeAllWindows=Meta+D,none,Minimizar todas as janelas
 Move Tablet to Next LogicalOutput=none,none,Mover o tablet para a próxima saída
 MoveMouseToCenter=Meta+F6,Meta+F6,Centralizar ponteiro na tela
 MoveMouseToFocus=Meta+F5,Meta+F5,Centralizar ponteiro na janela em foco
@@ -55,7 +60,7 @@ MoveZoomRight=none,none,Mover a área ampliada para a direita
 MoveZoomUp=none,none,Mover a área ampliada para cima
 Overview=Meta+W,Meta+W,Alternar para visão geral
 Setup Window Shortcut=none,none,Configurar atalhos para a janela
-Show Desktop=Meta+D,Meta+D,Espiar área de trabalho
+Show Desktop=none,Meta+D,Espiar área de trabalho
 Switch One Desktop Down=Meta+Ctrl+Down,Meta+Ctrl+Down,Mudar para a área de trabalho abaixo
 Switch One Desktop Up=Meta+Ctrl+Up,Meta+Ctrl+Up,Mudar para a área de trabalho acima
 Switch One Desktop to the Left=Meta+Ctrl+Left,Meta+Ctrl+Left,Mudar para a área de trabalho à esquerda
@@ -205,34 +210,34 @@ view_zoom_in=Meta++\tMeta+=,Meta++\tMeta+=,Ampliar
 view_zoom_out=Meta+-,Meta+-,Reduzir
 
 [kwin][$InverseAction]
-Cycle Overview=Cycle Overview Opposite
+Cycle Overview Opposite=Cycle Overview
 Decrease Opacity=Increase Opacity
 MoveZoomDown=MoveZoomUp
 MoveZoomLeft=MoveZoomRight
 Switch One Desktop Up=Switch One Desktop Down
 Switch One Desktop to the Left=Switch One Desktop to the Right
 Switch Window Down=Switch Window Up
-Switch Window Right=Switch Window Left
+Switch Window Left=Switch Window Right
 Switch to Next Desktop=Switch to Previous Desktop
-Switch to Previous Screen=Switch to Next Screen
-Switch to Screen Above=Switch to Screen Below
-Switch to Screen to the Right=Switch to Screen to the Left
+Switch to Next Screen=Switch to Previous Screen
+Switch to Screen Below=Switch to Screen Above
+Switch to Screen to the Left=Switch to Screen to the Right
 Walk Through Windows (Reverse)=Walk Through Windows
 Walk Through Windows Alternative=Walk Through Windows Alternative (Reverse)
 Walk Through Windows of Current Application=Walk Through Windows of Current Application (Reverse)
-Walk Through Windows of Current Application Alternative=Walk Through Windows of Current Application Alternative (Reverse)
-Window Grow Horizontal=Window Shrink Horizontal
+Walk Through Windows of Current Application Alternative (Reverse)=Walk Through Windows of Current Application Alternative
+Window Grow Vertical=Window Shrink Vertical
+Window Lower=Window Raise
 Window One Desktop Down=Window One Desktop Up
 Window One Desktop to the Right=Window One Desktop to the Left
-Window One Screen Up=Window One Screen Down
+Window One Screen Down=Window One Screen Up
 Window One Screen to the Right=Window One Screen to the Left
 Window Pack Right=Window Pack Left
 Window Pack Up=Window Pack Down
-Window Raise=Window Lower
-Window Shrink Vertical=Window Grow Vertical
+Window Shrink Horizontal=Window Grow Horizontal
+Window to Next Desktop=Window to Previous Desktop
 Window to Next Screen=Window to Previous Screen
-Window to Previous Desktop=Window to Next Desktop
-view_zoom_in=view_zoom_out
+view_zoom_out=view_zoom_in
 
 [mediacontrol]
 _k_friendly_name=Controlador de mídia
@@ -248,6 +253,12 @@ seekbackwardmedialong=none,none,Reprodução de mídia retrocede 30s
 seekforwardmedia=Media Fast Forward,Media Fast Forward,Reprodução de mídia avança 5s
 seekforwardmedialong=none,none,Reprodução de mídia avança 30s
 stopmedia=Media Stop,Media Stop,Parar reprodução de mídia
+
+[net.venipa.ytmdesktop]
+603EAEEE39A9DF24276E6A97E166981E-Alt+Shift+Space=Alt+Shift+Space,Alt+Shift+Space,YouTube Music for Desktop shortcut: Alt+Shift+Space
+B9BA4A18E6D7A41C4B9DE707BA5DA55E-Alt+Shift+Right=Alt+Shift+Right,Alt+Shift+Right,YouTube Music for Desktop shortcut: Alt+Shift+Right
+D02250D1BE738FFDD5FCA6D7C63588CB-Alt+Shift+Left=Alt+Shift+Left,Alt+Shift+Left,YouTube Music for Desktop shortcut: Alt+Shift+Left
+_k_friendly_name=YouTube Music for Desktop
 
 [org_kde_powerdevil]
 Decrease Keyboard Brightness=Keyboard Brightness Down,Keyboard Brightness Down,Reduzir a iluminação do teclado
@@ -287,6 +298,7 @@ activate widget 179=none,none,Ativar o widget Monitor do sistema
 activate widget 209=none,none,Ativar o widget Gerenciador de tarefas apenas com ícones
 activate widget 217=Alt+F1,none,Ativar o widget Lançador de aplicativos
 activate widget 297=Alt+F1,none,Ativar o widget Lançador de aplicativos
+activate widget 347=Alt+F1,none,Ativar o widget Lançador de aplicativos
 activate widget 48=none,none,Ativar o widget Lançador de aplicativos
 activate widget 99=none,none,Ativar o widget Lançador de aplicativos
 clear history=none,none,Limpar histórico de notificações
@@ -312,8 +324,12 @@ toggle do not disturb=none,none,Alternar o "Não perturbe"
 [services][kitty.desktop]
 _launch=Ctrl+Alt+T
 
-[services][net.local.customkeys.sh-2.desktop]
-_launch=Ctrl+Alt+W
+[services][net.local.vicinae-toggle.desktop]
+_launch=Alt+Space\tAlt+F2
 
 [services][org.kde.konsole.desktop]
+_launch=none
+
+[services][org.kde.krunner.desktop]
+RunClipboard=none
 _launch=none

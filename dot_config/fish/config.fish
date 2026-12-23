@@ -108,3 +108,5 @@ end
 
 # Added by Antigravity CLI installer
 fish_add_path -g $HOME/.local/bin
+
+fish_add_path /home/matheusp/.spicetify
